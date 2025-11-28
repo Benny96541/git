@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIT 簡約學習指南</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="container">
+        <h1>🚀 GIT 核心指令速學</h1>
+        <p class="subtitle">從零開始掌握版本控制的七大關鍵操作。</p>
+    </header>
+
+    <main class="container">
+
+        <section class="command-card">
+            <h2>1. git add</h2>
+            <div class="code-block">git add &lt;file&gt; / git add .</div>
+            <h3>用途</h3>
+            <p>將檔案從 **工作目錄 (Working Directory)** 移到 **暫存區 (Staging Area)**，準備好納入下一次的 COMMIT 紀錄。</p>
+        </section>
+
+        <section class="command-card">
+            <h2>2. git commit</h2>
+            <div class="code-block">git commit -m "你的提交訊息"</div>
+            <h3>用途</h3>
+            <p>將暫存區的內容永久儲存為一個新的版本紀錄 (**Commit**)。提交訊息 (message) 應簡潔描述本次變更內容。</p>
+        </section>
+
+        <section class="command-card">
+            <h2>3. git push</h2>
+            <div class="code-block">git push origin &lt;branch-name&gt;</div>
+            <h3>用途</h3>
+            <p>將本地的 COMMIT 紀錄上傳到遠端倉庫 (如 GitHub, GitLab) 的指定分支，與團隊成員分享你的最新進度。</p>
+        </section>
+
+        <section class="command-card">
+            <h2>4. git pull</h2>
+            <div class="code-block">git pull origin &lt;branch-name&gt;</div>
+            <h3>用途</h3>
+            <p>從遠端倉庫抓取 (Fetch) 最新內容，並自動與本地的分支進行合併 (Merge)，以保持與團隊進度同步。</p>
+        </section>
+
+        <section class="command-card">
+            <h2>5. git revert</h2>
+            <div class="code-block">git revert &lt;commit-hash&gt;</div>
+            <h3>用途</h3>
+            <p>撤銷某一個舊的 Commit 所做的變更，但 **保留變更紀錄**。它會產生一個新的 Commit 來取消舊 Commit 的效果，是相對安全的撤銷方式。</p>
+        </section>
+
+        <section class="command-card">
+            <h2>6. git checkout</h2>
+            <div class="code-block">git checkout &lt;branch-name&gt; / git checkout &lt;commit-hash&gt;</div>
+            <h3>用途</h3>
+            <p>切換到不同的分支或歷史版本。它是版本穿梭的核心指令。 (注意：在新版 GIT 中，切換分支建議使用 **git switch**，此指令多用於檔案或歷史版本操作)</p>
+        </section>
+
+        <section class="command-card">
+            <h2>7. git merge</h2>
+            <div class="code-block">git merge &lt;source-branch&gt;</div>
+            <h3>用途</h3>
+            <p>將指定分支 (source-branch) 的內容合併到目前所在的分支。這是整合不同功能開發的核心步驟。</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 GIT 學習指南 | 簡約設計</p>
+    </footer>
+
+</body>
+</html>

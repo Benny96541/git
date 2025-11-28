@@ -1,0 +1,88 @@
+/* --- 全域設定與基礎簡約風格 --- */
+body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    background-color: #f7f7f7; /* 淺灰色背景 */
+    color: #333333; /* 標準文字顏色 */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto; /* 內容置中 */
+    padding: 20px 0;
+}
+
+/* --- 標題區塊 (Header) --- */
+header {
+    background-color: #ffffff; /* 白色背景 */
+    text-align: center;
+    padding: 40px 0 20px 0;
+    border-bottom: 2px solid #e0e0e0; /* 簡約分隔線 */
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #F05032; /* GIT 紅作為主標題強調色 */
+    margin-bottom: 5px;
+}
+
+header .subtitle {
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* --- 指令卡片設計 (Main Content) --- */
+.command-card {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* 輕微陰影，增加立體感 */
+    transition: transform 0.2s;
+}
+
+.command-card:hover {
+    transform: translateY(-3px); /* 滑鼠懸停效果 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.command-card h2 {
+    font-size: 1.8em;
+    color: #333333;
+    border-bottom: 3px solid #4CAF50; /* 指令名稱下的強調線 (指令綠) */
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.command-card h3 {
+    font-size: 1.2em;
+    color: #333333;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* --- 程式碼區塊樣式 --- */
+.code-block {
+    background-color: #eeeeee; /* 淺灰底 */
+    color: #007bff; /* 藍色指令文字 */
+    padding: 10px 15px;
+    border-left: 5px solid #007bff; /* 左側藍色線條強調 */
+    font-family: 'Consolas', 'Courier New', monospace; /* 等寬字體 */
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+/* --- 頁尾 (Footer) --- */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    border-top: 1px solid #e0e0e0;
+    color: #999999;
+    font-size: 0.9em;
+}
